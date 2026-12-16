@@ -1,3 +1,4 @@
+import os
 from ast import While
 from codecs import charmap_build
 import datetime as date
@@ -11,7 +12,7 @@ import mysql.connector as sql
 
 dates1 = date.datetime.now()
 
-mycon = sql.connect(host="localhost", user="root", password="REMOVED_SECRET", database="nbank")
+mycon = sql.connect(host="localhost", user="root", password=os.environ.get('MYSQL_PASSWORD', ''), database="nbank")
 mycur = mycon.cursor()
 while True:
     print("\n")
@@ -422,7 +423,7 @@ import mysql.connector as sql
 
 dates1 = date.datetime.now()
 
-mycon = sql.connect(host="localhost", user="root", password="REMOVED_SECRET", database="nbank")
+mycon = sql.connect(host="localhost", user="root", password=os.environ.get('MYSQL_PASSWORD', ''), database="nbank")
 mycur = mycon.cursor()
 while True:
     print("\n")

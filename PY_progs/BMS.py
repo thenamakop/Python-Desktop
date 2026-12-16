@@ -1,3 +1,4 @@
+import os
 #-------------------------------------------------------------------------------
 # Name:        module1
 # Purpose:
@@ -11,7 +12,7 @@
 
 import random
 import mysql.connector
-con=mysql.connector.connect(host='localhost',user='root',password='REMOVED_SECRET',database='n_bank')
+con=mysql.connector.connect(host='localhost',user='root',password=os.environ.get('MYSQL_PASSWORD', ''),database='n_bank')
 cursor=con.cursor()
 ctr=0
 bank=1

@@ -1,6 +1,7 @@
+import os
 import random
 import mysql.connector as pymysql
-con=pymysql.oonnect(host='localhost‘,user='root‘,password='REMOVED_SECRET')
+con=pymysql.oonnect(host='localhost‘,user='root‘,password=os.environ.get('MYSQL_PASSWORD', ''))
 cursor=con.cursor()
 ctr=0
 bank=1

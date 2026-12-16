@@ -1,0 +1,26 @@
+# Virtual environments and Python caches
+.venv/
+venv/
+env/
+myenv/
+pyqt/
+PY_progs/Browser/browser/
+PY_progs/WasteWise/WasteWise/Lib/
+PY_progs/WasteWise/WasteWise/Scripts/
+PY_progs/WasteWise/WasteWise/Include/
+pyvenv.cfg
+pip-selfcheck.json
+__pycache__/
+*.pyc
+.mypy_cache/
+.idea/
+
+# Keys and local settings: never commit these
+.env
+.env.*
+!.env.example
+
+# Large local data and archives kept off GitHub
+ecommerce_transactions.csv
+Mega Programming Bundle/
+*.rar

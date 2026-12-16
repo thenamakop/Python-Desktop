@@ -1,3 +1,4 @@
+import os
 # python script for sending message update 
 
 import time 
@@ -12,7 +13,7 @@ def sendSMS():
 	# a app on sinchSMS 
 	number = 'your_mobile_number'
 	app_key = 'your_app_key'
-	app_secret = 'REMOVED_SECRET'
+	app_secret = os.environ['SINCH_APP_SECRET']
 
 	# enter the message to be sent 
 	message = 'Hello Message!!!'

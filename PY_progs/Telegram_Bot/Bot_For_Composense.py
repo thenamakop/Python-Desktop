@@ -1,3 +1,4 @@
+import os
 import serial
 import logging
 from telegram import Update
@@ -10,7 +11,7 @@ logging.basicConfig(
 )
 
 # Telegram Bot Token (Get from BotFather)
-TOKEN = "REMOVED_SECRET"
+TOKEN = os.environ['TELEGRAM_BOT_TOKEN']
 
 # Serial port configuration
 SERIAL_PORT = 'COM3'  # Update with your port

@@ -1,8 +1,9 @@
+import os
 import telebot
 import requests
 
-bot = telebot.TeleBot("REMOVED_SECRET")
-weather_api_key = "REMOVED_SECRET"
+bot = telebot.TeleBot(os.environ['TELEGRAM_BOT_TOKEN'])
+weather_api_key = os.environ['OPENWEATHER_API_KEY']
 
 
 @bot.message_handler(commands=["temps"])

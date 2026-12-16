@@ -1,7 +1,8 @@
+import os
 import mapbox
 
 mapbox_client = mapbox.Client(
-    access_token="REMOVED_SECRET"
+    access_token=os.environ['MAPBOX_ACCESS_TOKEN']
 )
 
 response = mapbox_client.directions(

@@ -1,9 +1,10 @@
+import os
 import telegram.ext
 import serial
 import time
 
 # Telegram bot token (replace with your bot's token)
-TOKEN = "REMOVED_SECRET"
+TOKEN = os.environ['TELEGRAM_BOT_TOKEN']
 
 # Serial port for Arduino (replace with your Arduino's serial port, e.g., "/dev/ttyUSB0" for Linux, "COM3" for Windows)
 SERIAL_PORT = "COM5"
