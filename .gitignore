@@ -24,3 +24,10 @@ __pycache__/
 ecommerce_transactions.csv
 Mega Programming Bundle/
 *.rar
+
+# Local coursework and course material
+.trae/
+~$*
+/class/Exam/
+/class/DA/Class Files/
+/class/lab/Numpy_Pandas_Matplotlib_Seabon/

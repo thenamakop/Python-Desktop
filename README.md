@@ -3,6 +3,8 @@
 Welcome to **Python-Desktop**!  
 This repository is a comprehensive collection of my Python code and projects, created during my school courses, college assignments, personal exploration, and side projects. It serves as a portfolio of my Python learning journey, showcasing my skills, growth, and achievements in programming.
 
+Four projects that started here now have their own repositories, with their history: [tictactoe-3d](https://github.com/thenamakop/tictactoe-3d), [telegram-arduino-bots](https://github.com/thenamakop/telegram-arduino-bots), [najjarbattu-bank](https://github.com/thenamakop/najjarbattu-bank) and [grover-search-qiskit](https://github.com/thenamakop/grover-search-qiskit).
+
 ---
 
 ## 📚 About
@@ -22,31 +24,41 @@ The repository is organized as follows:
 
 ```
 /
-├── .github/               # GitHub-specific files (e.g., workflows, issue templates)
-├── .mypy_cache/           # Cache for mypy type checker (root level)
-├── .venv/                 # Virtual environment for Python dependencies
-├── class/                 # Code and projects from school and college courses
-│   ├── Exam/              # Exam-related code or practice problems
-│   ├── lab/               # Lab assignments and exercises
-│   └── Sample Papers/     # Sample exam papers or practice problems
-├── PY_progs/              # General Python programs and scripts
-│   ├── .mypy_cache/       # Cache for mypy type checker (PY_progs level)
-│   ├── Browser/           # Browser-related projects or scripts
-│   ├── Code_Snippets/     # Collection of useful code snippets
-│   ├── Coffee/            # Project or scripts related to coffee (e.g., automation)
-│   ├── CompoSense/        # Compost Sensor Project (see thenamakop/CompoSense for more details)
-│   ├── Games/             # Game development projects (e.g., Tic-Tac-Toe)
-│   ├── LearnPython/       # Python learning materials or exercises
-│   ├── Python 5 day program/ # A 5-day Python learning challenge
-│   ├── Repo-Graphing/     # Tools for graphing repository data
-│   ├── Telegram_Bot/      # A Telegram bot project
-│   ├── TicTacToe/         # Tic-Tac-Toe game implementation
-│   ├── WasteWise/         # Waste management project for efficient routing strategies for garbage collection trucks
-│   └── Website/           # Website-related projects or scripts
-└── README.md              # This file
+├── class/                    # My work from college courses
+│   ├── DA/                   # Data analytics: lab work, assignments, and my mini project (Lab/Mini_Project_Final/)
+│   ├── lab/                  # Python lab assignments and exercises
+│   ├── Quantum/              # Quantum computing: Grover's search in Qiskit and write-ups
+│   └── Sample Papers/        # My solutions to sample papers
+├── PY_progs/                 # My own Python programs and scripts
+│   ├── Browser/              # Web browsers in PyQt5
+│   ├── Code_Snippets/        # Small useful snippets
+│   ├── Coffee/               # A coffee-shop ordering prototype (menu, QR code, SMS)
+│   ├── Games/                # Small games
+│   ├── LearnPython/          # Python and data-structure exercises from my learning
+│   ├── Python 5 day program/ # A 5-day Python learning program
+│   ├── Telegram_Bot/         # Telegram bots (now also in telegram-arduino-bots)
+│   ├── TicTacToe/            # Tic-tac-toe in 3D (now also in tictactoe-3d)
+│   ├── WasteWise/            # Waste-collection truck routing for Delhi (early work)
+│   └── *.py                  # Single-file programs, from first scripts to a Sudoku generator
+├── .env.example              # The environment variables the scripts read (see below)
+└── README.md                 # This file
 ```
 
 > **Note:** Each folder may contain subfolders and additional README files with specific details and outcomes.
+
+---
+
+## 🔑 Environment variables
+
+No keys or passwords are stored in this repository. The scripts that need one read it from an environment variable; `.env.example` lists them. Copy it to `.env` (never committed) or set them in your shell:
+
+| Variable | Used by |
+|---|---|
+| `TELEGRAM_BOT_TOKEN` | The Telegram bots in `PY_progs/Telegram_Bot/`: a token from `@BotFather` |
+| `OPENWEATHER_API_KEY` | The weather bots (`Simple_bot.py`, `bot1.py`): an OpenWeatherMap API key |
+| `SINCH_APP_SECRET` | `PY_progs/Coffee/sms_send.py`: a Sinch app secret for sending SMS |
+| `MAPBOX_ACCESS_TOKEN` | `PY_progs/WasteWise/WasteWise/Mapbox_script.py`: a Mapbox access token |
+| `MYSQL_PASSWORD` | The banking programs (`Najjarbattu_Bank.py`, `BMS.py`): the local MySQL `root` password |
 
 ---
 
